@@ -1738,15 +1738,16 @@
                                 <a href="https://create.kahoot.it/share/be-legal-be-cool-faza-nationala-grupa-iii/7619280b-2f63-455b-80df-861c8be4b9ee" target="_blank" class="btn-doc" style="background:#46178f; color: white; border: none;"><i class="fas fa-gamepad"></i> Kahoot Grupa III</a>
                             </div>
                         </div>`;
-                } else if (tab === 'regulament') {
+           } else if (tab === 'regulament') {
                     content = `
                         <div class="oly-year-card">
-                            <h4>Regulament Be Legal! Be Cool!</h4>
-                            <p>Informațiile și regulamentul concursului juridic pentru anul 2025 vor fi publicate aici.</p>
+                            <h4>Regulament și Bibliografie 2026 - Be Legal! Be Cool!</h4>
+                            <div class="doc-links-container">
+                                <a href="https://drive.google.com/file/d/1zlf3eTSnsgMH201v2wjg20HUp3llttSK/view" target="_blank" class="btn-doc"><i class="fas fa-file-alt"></i> Regulament concurs 2026</a>
+                                <a href="https://drive.google.com/file/d/1d57WRIb91MXfFShS7iKna8VOzXa5KfxZ/view" target="_blank" class="btn-doc"><i class="fas fa-book"></i> Bibliografie 2026</a>
+                            </div>
                         </div>`;
                 }
-            }
-            
             const tabContent = document.getElementById('tab-content');
             if (tabContent) tabContent.innerHTML = content;
         }
