@@ -1256,18 +1256,21 @@
             if(pageId === 'olimpiada') { renderOlimpiadaMain(); return; }
             if(pageId === 'sociala') { renderSocialaMain(); return; }
 
-            if(pageId === 'galerie') {
+           if(pageId === 'galerie') {
                 app.innerHTML = `
                     <h2 class="page-title">Galerie Foto Evenimente</h2>
-                    <div style="background: white; border-radius: 15px; padding: 40px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 40px;">
-                        <i class="fas fa-camera-retro" style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;"></i>
-                        <h3 style="color: var(--primary-dark); font-size: 1.8rem; margin-bottom: 15px;">Albumul Foto Oficial</h3>
-                        <p style="color: #555; margin-bottom: 30px; font-size: 1.1rem; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6;">
-                            Accesează arhiva noastră digitală pentru a vedea cele mai frumoase momente de la Olimpiada de Educație Socială și de la Concursul Național „Be legal! Be cool!”.
+                    <div style="background: white; border-radius: 15px; padding: 25px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); margin-bottom: 30px;">
+                        <p style="color: #555; margin-bottom: 20px; text-align: center; font-size: 1.05rem;">
+                            Momente surprinse la Olimpiada de Educație Socială și la Concursul Național „Be legal! Be cool!”.
                         </p>
-                        <a href="https://drive.google.com/drive/folders/10ykvYGKlhJrOiQpDqokaLAV38pRXG-8r?usp=drive_link" target="_blank" style="display: inline-block; padding: 15px 35px; background: var(--accent); color: white; text-decoration: none; border-radius: 50px; font-weight: bold; font-size: 1.1rem; transition: 0.3s; box-shadow: 0 5px 15px rgba(255, 71, 87, 0.4);">
-                            <i class="fas fa-images"></i> Deschide Galeria Foto
-                        </a>
+                        <div style="width: 100%; height: 650px; border-radius: 12px; overflow: hidden; border: 1px solid #eee;">
+                            <iframe src="https://drive.google.com/embeddedfolderview?id=10ykvYGKlhJrOiQpDqokaLAV38pRXG-8r#grid" style="width: 100%; height: 100%; border: 0;"></iframe>
+                        </div>
+                        <div style="text-align: center; margin-top: 20px;">
+                            <a href="https://drive.google.com/drive/folders/10ykvYGKlhJrOiQpDqokaLAV38pRXG-8r?usp=sharing" target="_blank" style="display: inline-block; padding: 10px 25px; background: var(--primary); color: white; text-decoration: none; border-radius: 50px; font-weight: 600; font-size: 0.95rem;">
+                                <i class="fas fa-external-link-alt"></i> Deschide albumul complet în Google Drive
+                            </a>
+                        </div>
                     </div>
                     <div class="olympiad-grid" style="margin-top: 30px;">
                         <div class="olympiad-card" style="cursor: default; padding: 30px; border-top: 5px solid var(--primary);">
